@@ -1,0 +1,44 @@
+{
+  "default_width": 100,
+  "default_height": 100,
+  "space_h": 0,
+  "space_v": 0,
+  "flags": 0,
+  "overlay_width": 400,
+  "overlay_height": 200,
+  "elements": [
+    {
+      "type": 1,
+      "pos": [100, 0],
+      "id": "up",
+      "z_level": 1,
+      "mapping": [0, 0, 100, 100],
+      "code": 107
+    },
+    {
+      "type": 1,
+      "pos": [100, 100],
+      "id": "down",
+      "z_level": 1,
+      "mapping": [100, 0, 100, 100],
+      "code": 110
+    },
+    {
+      "type": 1,
+      "pos": [0, 100],
+      "id": "left",
+      "z_level": 1,
+      "mapping": [200, 0, 100, 100],
+      "code": 108
+    },
+    {
+      "type": 1,
+      "pos": [200, 100],
+      "id": "right",
+      "z_level": 1,
+      "mapping": [300, 0, 100, 100],
+      "code": 109
+    }
+  ],
+  "version": 508
+}
